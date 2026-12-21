@@ -1,0 +1,135 @@
+[
+  {
+    "id": "D01",
+    "title": "Clinic visit note",
+    "source": "Harbor Family Clinic",
+    "date": "20 Dec 2026",
+    "type": "Own clinic",
+    "icon": "file",
+    "lines": [
+      "Encounter: outpatient consultation.",
+      "Patient reports intermittent dizziness when standing, described as lightheadedness.",
+      "Seated blood pressure: 158/92 mmHg. Pulse: 96 bpm.",
+      "Recorded conditions: hypertension since 2019; type 2 diabetes since 2021."
+    ]
+  },
+  {
+    "id": "D02",
+    "title": "Complete blood count",
+    "source": "North Diagnostics",
+    "date": "17 Dec 2026",
+    "type": "Laboratory",
+    "icon": "flask",
+    "lines": [
+      "Specimen: venous blood.",
+      "Hemoglobin 10.8 g/dL (report reference interval: 12.0–15.5 g/dL).",
+      "MCV 77 fL (report reference interval: 80–100 fL).",
+      "White blood cells 6.9 × 10⁹/L."
+    ]
+  },
+  {
+    "id": "D03",
+    "title": "Chemistry & diabetes panel",
+    "source": "North Diagnostics",
+    "date": "18 Dec 2026",
+    "type": "Laboratory",
+    "icon": "flask",
+    "lines": [
+      "Specimen: fasting blood sample.",
+      "Fasting glucose 154 mg/dL (report reference interval: 70–99 mg/dL).",
+      "HbA1c 8.2% (report reference interval: 4.0–5.6%).",
+      "Creatinine 0.91 mg/dL. Potassium 4.4 mmol/L."
+    ]
+  },
+  {
+    "id": "D04",
+    "title": "12-lead ECG report",
+    "source": "City Hospital",
+    "date": "18 Dec 2026",
+    "type": "Cardiology",
+    "icon": "heart",
+    "lines": [
+      "12-lead ECG report.",
+      "Rhythm: sinus rhythm; heart rate 84 bpm.",
+      "No ST-segment deviation recorded in this report."
+    ]
+  },
+  {
+    "id": "D05",
+    "title": "Emergency department note",
+    "source": "City Hospital",
+    "date": "04 Nov 2026",
+    "type": "Emergency",
+    "icon": "file",
+    "lines": [
+      "Presentation: chest tightness and lightheadedness.",
+      "Recorded blood pressure: 168/96 mmHg.",
+      "Troponin I: 8 ng/L at 14:10; 7 ng/L at 16:10.",
+      "Discharge documentation filed at the same encounter."
+    ]
+  },
+  {
+    "id": "D06",
+    "title": "Medication list",
+    "source": "Harbor Family Clinic",
+    "date": "19 Dec 2026",
+    "type": "Own clinic",
+    "icon": "pill",
+    "lines": [
+      "Medication list recorded at clinic. Reconciliation not completed.",
+      "Amlodipine 5 mg daily. Lisinopril 10 mg daily.",
+      "Metformin 500 mg twice daily.",
+      "Allergy: penicillin (rash), recorded in 2018."
+    ]
+  },
+  {
+    "id": "D07",
+    "title": "Medication review",
+    "source": "Oakview Endocrinology",
+    "date": "19 Dec 2026",
+    "type": "External clinic",
+    "icon": "pill",
+    "lines": [
+      "Medication list captured from the endocrinology visit.",
+      "Metformin 1,000 mg twice daily.",
+      "No reconciliation with Harbor Family Clinic is documented in this record."
+    ]
+  },
+  {
+    "id": "D08",
+    "title": "Foot sensation assessment",
+    "source": "Oakview Endocrinology",
+    "date": "21 Oct 2026",
+    "type": "External clinic",
+    "icon": "file",
+    "lines": [
+      "Bilateral foot sensation assessment.",
+      "Reduced monofilament sensation at both great toes.",
+      "Skin intact at the time of examination."
+    ]
+  },
+  {
+    "id": "D09",
+    "title": "Wrist fracture follow-up",
+    "source": "City Hospital",
+    "date": "14 Mar 2025",
+    "type": "Orthopedics",
+    "icon": "file",
+    "lines": [
+      "Follow-up for left distal radius fracture.",
+      "Cast removed at this visit; range of motion documented."
+    ]
+  },
+  {
+    "id": "D10",
+    "title": "Refraction assessment",
+    "source": "Westside Eye Clinic",
+    "date": "08 Feb 2026",
+    "type": "External clinic",
+    "icon": "file",
+    "lines": [
+      "Routine refraction assessment.",
+      "Updated spectacle prescription for presbyopia."
+    ]
+  }
+]
